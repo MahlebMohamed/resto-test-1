@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <title>Restaurant Paradis · Alger · Menu &amp; Réservation</title>
+  <meta name="description" content="Cuisine méditerranéenne au cœur d'Alger. Carte complète : entrées, pâtes, viandes, burgers. Livraison disponible. ☎ 05 54 32 10 98">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6b1f2a">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Restaurant Paradis · Menu">
+  <meta property="og:description" content="Cuisine méditerranéenne à Alger. Livraison disponible.">
+  <meta property="og:type" content="restaurant.menu">
+  <meta property="og:locale" content="fr_DZ">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Schema.org structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Restaurant Paradis",
+    "servesCuisine": "Mediterranean",
+    "priceRange": "500–7500 Da",
+    "telephone": "+213554321098",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Centre",
+      "addressLocality": "Alger",
+      "addressRegion": "Alger",
+      "addressCountry": "DZ"
+    },
+    "url": "",
+    "sameAs": [],
+    "hasMenu": {
+      "@type": "Menu",
+      "name": "Carte Restaurant Paradis"
+    }
+  }
+  </script>
+</head>
+<body>
+  <div class="page-shell">
+
+    <!-- Top bar -->
+    <header class="topbar" role="banner">
+      <button class="topbar__icon-btn" aria-label="Menu navigation" id="menu-nav-btn">
+        <svg width="20" height="14" viewBox="0 0 20 14" fill="none" aria-hidden="true">
+          <rect width="20" height="2" rx="1" fill="currentColor"/>
+          <rect y="6" width="14" height="2" rx="1" fill="currentColor"/>
+          <rect y="12" width="20" height="2" rx="1" fill="currentColor"/>
+        </svg>
+      </button>
+
+      <div class="topbar__brand">
+        <div class="topbar__logo" aria-hidden="true">
+          <svg viewBox="0 0 22 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="11" cy="11" r="10" fill="#6b1f2a" stroke="#c9a961" stroke-width="1.5"/>
+            <!-- Stylized tree -->
+            <line x1="11" y1="19" x2="11" y2="8" stroke="#f5e8d0" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M11 8 C11 8 7 6 6 3 C8 4 10 5 11 8Z" fill="#f5e8d0"/>
+            <path d="M11 8 C11 8 15 6 16 3 C14 4 12 5 11 8Z" fill="#f5e8d0"/>
+            <path d="M11 11 C11 11 8 9.5 7 7 C9 8 10.5 9 11 11Z" fill="#f5e8d0"/>
+            <path d="M11 11 C11 11 14 9.5 15 7 C13 8 11.5 9 11 11Z" fill="#f5e8d0"/>
+          </svg>
+        </div>
+        <div>
+          <div class="topbar__name">RESTAURANT PARADIS</div>
+          <div class="topbar__sub">CENTRE · ALGER</div>
+        </div>
+      </div>
+
+      <button class="topbar__icon-btn" aria-label="Rechercher un plat" id="search-btn">
+        <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+          <circle cx="7.5" cy="7.5" r="5.5" stroke="currentColor" stroke-width="1.8"/>
+          <line x1="11.5" y1="11.5" x2="16" y2="16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </header>
+
+    <!-- Hero -->
+    <div class="hero" role="img" aria-label="Menu — Restaurant Paradis">
+      <div class="hero__ornament">
+        <span class="hero__ornament-line"></span>
+        <span class="hero__diamond">◆</span>
+        <span class="hero__diamond" style="font-size:14px; color: var(--gold);">◆</span>
+        <span class="hero__diamond">◆</span>
+        <span class="hero__ornament-line"></span>
+      </div>
+      <h1 class="hero__title">MENU</h1>
+      <p class="hero__subtitle">Cuisine méditerranéenne · Alger</p>
+      <div class="hero__ornament" style="margin-top:8px; margin-bottom:0;">
+        <span class="hero__ornament-line"></span>
+        <span class="hero__diamond">◆</span>
+        <span class="hero__diamond" style="font-size:14px; color: var(--gold);">◆</span>
+        <span class="hero__diamond">◆</span>
+        <span class="hero__ornament-line"></span>
+      </div>
+    </div>
+
+    <!-- Category nav -->
+    <nav class="cat-nav" id="category-nav" aria-label="Catégories du menu">
+      <!-- Populated by JS -->
+    </nav>
+
+    <!-- Main menu -->
+    <main class="menu-wrapper">
+      <div id="menu-sections" role="list" aria-label="Menu complet">
+        <!-- Populated by JS -->
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" role="contentinfo">
+      <p class="footer__ornament">◆ · ◆ · ◆</p>
+      <p class="footer__name">RESTAURANT PARADIS</p>
+      <p class="footer__address">Centre · Alger</p>
+      <div class="footer__links">
+        <a href="tel:+213554321098">05 54 32 10 98</a>
+        <span class="footer__sep">·</span>
+        <span>Livraison disponible</span>
+      </div>
+      <p class="footer__copy">© 2026 Restaurant Paradis · Tous droits réservés</p>
+    </footer>
+
+    <!-- Sticky CTA bar -->
+    <div class="cta-bar" role="complementary" aria-label="Contact">
+      <a href="tel:+213554321098" class="cta-btn cta-btn--call">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="M3 1h3l1.5 4L6 6.5c1 2 2.5 3.5 4.5 4.5L12 9.5l4 1.5v3c0 1-1 2-2 1.5C5 13 1 7 1 3c-.5-1 .5-2 1.5-2H3Z" fill="currentColor"/>
+        </svg>
+        Appeler
+      </a>
+      <a href="https://wa.me/213554321098" target="_blank" rel="noopener" class="cta-btn cta-btn--whatsapp">
+        <svg width="17" height="17" viewBox="0 0 17 17" fill="none" aria-hidden="true">
+          <path fill-rule="evenodd" clip-rule="evenodd" d="M8.5 1C4.36 1 1 4.36 1 8.5c0 1.33.35 2.58.96 3.66L1 16l3.96-.94A7.46 7.46 0 0 0 8.5 16C12.64 16 16 12.64 16 8.5S12.64 1 8.5 1ZM6.2 5.3c-.17-.37-.35-.38-.5-.39h-.43c-.15 0-.39.06-.6.29C4.47 5.43 3.8 6.07 3.8 7.35c0 1.27.93 2.5 1.06 2.68.13.17 1.8 2.87 4.42 3.91 2.19.87 2.63.7 3.1.65.48-.04 1.53-.63 1.74-1.23.22-.6.22-1.12.15-1.23-.07-.1-.24-.16-.5-.29s-1.54-.76-1.78-.85c-.23-.09-.4-.13-.57.13-.17.26-.65.85-.79 1.02-.15.17-.3.2-.56.07-.27-.13-1.12-.41-2.14-1.31-.79-.7-1.32-1.57-1.47-1.83-.16-.27-.02-.41.11-.54.12-.12.27-.3.4-.45.14-.16.18-.27.27-.44.09-.18.05-.33-.02-.46-.07-.13-.55-1.38-.77-1.88Z" fill="currentColor"/>
+        </svg>
+        WhatsApp
+      </a>
+    </div>
+
+  </div><!-- /.page-shell -->
+
+  <!-- Search overlay -->
+  <div class="search-overlay" id="search-overlay" role="dialog" aria-label="Recherche" aria-modal="true">
+    <div class="search-box">
+      <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true" style="flex-shrink:0; color:#b5ada4;">
+        <circle cx="7.5" cy="7.5" r="5.5" stroke="currentColor" stroke-width="1.8"/>
+        <line x1="11.5" y1="11.5" x2="16" y2="16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+      </svg>
+      <input
+        type="search"
+        class="search-input"
+        id="search-input"
+        placeholder="Rechercher un plat…"
+        autocomplete="off"
+        autocorrect="off"
+        spellcheck="false"
+      >
+      <button class="search-close" id="search-close" aria-label="Fermer">✕</button>
+    </div>
+    <div class="search-results" id="search-results" role="list"></div>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
